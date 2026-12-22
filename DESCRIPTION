@@ -1,5 +1,5 @@
 Package: ggbio
-Version: 1.63.1
+Version: 1.63.2
 Title: Visualization tools for genomic data
 Description: The ggbio package extends and specializes the grammar of
         graphics for biological data. The graphics are designed to
@@ -20,7 +20,7 @@ Authors@R: c(person("Tengfei", "Yin", role=c("aut"),
           person("Johannes", "Rainer", role="ctb"))
 Depends: methods, BiocGenerics, ggplot2 (>= 1.0.0)
 Imports: grid, grDevices, graphics, stats, utils, gridExtra, scales, reshape2,
-        gtable, Hmisc, biovizBase (>= 1.63.1), Biobase, S4Vectors (>= 0.13.13),
+        gtable, Hmisc, biovizBase (>= 1.63.2), Biobase, S4Vectors (>= 0.13.13),
         IRanges (>= 2.11.16), Seqinfo, GenomeInfoDb (>= 1.45.5),
         GenomicRanges (>= 1.61.1), SummarizedExperiment (>= 1.39.1),
         Biostrings (>= 2.77.2), Rsamtools (>= 2.25.1),
